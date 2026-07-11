@@ -1,0 +1,29 @@
+1.What did I learn today?
+
+Today i have learned about python fundamentels like functions,variables,return value,arguments,parameters,string,
+integer and other stuff like this
+
+
+2.What was difficult?
+
+difficulty was pretty easy.
+
+
+3.What mistakes did I make?
+
+I make a alot of mistakes during these study session
+i was taking integer input and didn't convert it from
+string to int
+
+4.What questions do I have?
+
+How can i use this all knowledge 
+to create a fully functional
+Application.
+
+5.What will I do tomorrow?
+i will be going to continue 
+my cs50 journey also i will 
+try to be consistent with 
+English learning and my 
+fitness journey.

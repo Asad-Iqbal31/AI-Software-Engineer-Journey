@@ -1,10 +1,13 @@
-x = int(input("Enter Number 1: "))
-y = int(input("Enter Number 2: "))
+def main():
+    x = float(input("Enter Number 1: "))
+    print('Square of x is: ',square(x))
 
 
+def square(x):
+    return x ** 2
 
-print(f'{x} + {y} = {x+y}')
-print(f'{x} - {y} = {x-y}')
-print(f'{x} * {y} = {x*y}')
-print(f'{x} / {y} = {x/y}')
+
+main()
+
+
 
