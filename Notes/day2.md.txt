@@ -1,0 +1,34 @@
+#Day 2
+
+## Concepts Learned
+
+Today i learned about
+floats
+round()
+f'{z:,}'
+f'{z:.2f}'
+user defined functions
+def keyword
+main() function
+return keyword
+scope of a variable
+
+## programs built
+built many programs
+
+area of reactangle
+area of circle
+average of three numbers
+calculator
+Celsius to Fahrenheit
+
+
+## Mistakes
+Everything was easy not much problem
+
+##Questions
+
+None
+
+Time Studied 
+3-4 hours 
