@@ -1,0 +1,29 @@
+# Day 3
+
+## Concepts Learned
+
+if
+elif
+else
+match
+
+## Practice Programs
+compare.py
+grade.py
+parity.py
+house.py
+age.py
+number.py
+accsses.py
+
+## Biggest Challenge
+understanding how to write clean code
+
+## What I Still Don't Understand:
+How to write code that is effective,compact and clean
+
+## Time Studied
+3 hours
+
+## Git Commit Message
+CS50 Lecture 1 complete
