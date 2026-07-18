@@ -1,0 +1,17 @@
+## What are the main concepts introduced?
+
+the main concepts which are introduced in this lecture is
+try except else statement and pass keyword
+
+## Which concept was the most confusing?
+
+most confusing part for me is about else statement
+that how it is mutualy exclusive with try statement
+
+
+## Which example did you like the most?
+
+the example like the most is number.py
+because in this i clearly understood 
+what is the function of try except and 
+else
